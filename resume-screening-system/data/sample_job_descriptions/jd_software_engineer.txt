@@ -1,0 +1,53 @@
+JOB TITLE: Senior Software Engineer
+
+COMPANY: InnovateTech Solutions
+LOCATION: San Francisco, CA (Hybrid – 3 days onsite)
+TYPE: Full-Time
+
+ABOUT THE ROLE
+We are looking for a talented and experienced Senior Software Engineer to join our rapidly growing engineering team. You will be responsible for designing, building, and maintaining scalable backend services and APIs that power our flagship platform serving millions of users. You will work closely with product, design, and infrastructure teams to deliver high-quality software that meets demanding performance and reliability requirements.
+
+RESPONSIBILITIES
+- Design and implement robust, scalable microservices using Python and/or Java
+- Build and maintain RESTful APIs and integrate with third-party services
+- Deploy and manage containerized workloads on AWS or GCP using Docker and Kubernetes
+- Contribute to CI/CD pipeline improvements and promote DevOps best practices
+- Optimize PostgreSQL and other relational database schemas and queries for performance
+- Participate in architecture discussions, code reviews, and technical planning sessions
+- Collaborate with cross-functional teams in an Agile/Scrum environment
+- Mentor junior engineers and help grow the team's technical capabilities
+- Ensure software quality through automated testing and thorough documentation
+
+REQUIRED QUALIFICATIONS
+- 5+ years of professional software engineering experience
+- Strong proficiency in Python and/or Java
+- Solid understanding of microservices architecture and distributed systems
+- Hands-on experience with AWS or GCP cloud services
+- Proficiency with Docker and Kubernetes for container orchestration
+- Experience with PostgreSQL or other relational databases
+- Strong experience designing and consuming REST APIs
+- Familiarity with CI/CD pipelines and DevOps tooling (Jenkins, GitHub Actions, etc.)
+- Experience with Git and collaborative development workflows
+- Bachelor's degree in Computer Science, Software Engineering, or related field
+
+PREFERRED QUALIFICATIONS
+- Experience with Redis or other caching technologies
+- Knowledge of event-driven architectures (Kafka, SQS/SNS)
+- Contributions to open-source projects
+- AWS or GCP certifications
+- Experience with infrastructure-as-code tools (Terraform, Ansible)
+- Familiarity with Agile/Scrum methodologies
+- Leadership or team lead experience
+
+WHAT WE OFFER
+- Competitive salary: $160,000 – $210,000
+- Annual performance bonus up to 15%
+- Comprehensive health, dental, and vision insurance
+- 401(k) with 4% employer match
+- Flexible PTO and remote work options
+- $5,000 annual professional development stipend
+- Stock options
+
+SKILLS REQUIRED: Python, Java, microservices, AWS, GCP, Docker, Kubernetes, PostgreSQL, REST API, CI/CD, Git, Agile, leadership, problem-solving, communication
+EXPERIENCE REQUIRED: 5 years
+EDUCATION REQUIRED: Bachelor's degree

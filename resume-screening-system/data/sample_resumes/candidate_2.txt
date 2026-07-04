@@ -1,0 +1,59 @@
+PRIYA SHARMA
+Data Scientist | Machine Learning Engineer
+Email: priya.sharma@email.com
+Phone: (555) 234-5678
+LinkedIn: linkedin.com/in/priyasharma
+
+SUMMARY
+Results-driven Data Scientist with 5 years of experience applying machine learning and deep learning techniques to solve complex business problems. Expertise in NLP, computer vision, and statistical modeling. Proven track record of deploying production ML models that generate measurable business value. Passionate about making data-driven decisions and communicating insights to non-technical stakeholders.
+
+SKILLS
+- Programming: Python, R, SQL, Bash
+- Machine Learning: machine learning, deep learning, NLP, computer vision, Scikit-learn, XGBoost, LightGBM
+- Deep Learning Frameworks: TensorFlow, PyTorch, Keras, Hugging Face Transformers
+- Data & Databases: Pandas, NumPy, PostgreSQL, MySQL, MongoDB, Spark (PySpark)
+- Visualization: data visualization, Tableau, Power BI, Matplotlib, Seaborn, Plotly
+- MLOps & Tools: Docker, Git, MLflow, Airflow, AWS SageMaker
+- Soft Skills: communication, teamwork, problem-solving, presentation, analytical thinking
+
+WORK EXPERIENCE
+
+Data Scientist — DataCo Analytics, New York, NY
+July 2021 – Present (3 years)
+- Developed and deployed a customer churn prediction model using TensorFlow achieving 92% AUC on held-out test set, saving $3.2M annually.
+- Built end-to-end NLP pipeline for sentiment analysis of customer reviews using BERT fine-tuning (PyTorch), processing 10K+ documents daily.
+- Created interactive Tableau dashboards for C-suite executives tracking 20+ KPIs across the business.
+- Designed A/B testing frameworks and conducted statistical significance analysis for product features.
+- Collaborated with data engineers to build Airflow DAGs for automated feature engineering pipelines.
+- Mentored 2 junior data scientists and conducted bi-weekly knowledge-sharing sessions.
+
+Machine Learning Engineer — AIStartup, Boston, MA
+June 2019 – June 2021 (2 years)
+- Trained and optimized computer vision models (CNNs) using PyTorch for defect detection, achieving 95% precision/recall.
+- Implemented production ML serving infrastructure using Docker and AWS SageMaker with <100ms inference latency.
+- Built recommendation system using collaborative filtering with NumPy/Scikit-learn, increasing user engagement by 22%.
+- Wrote data preprocessing pipelines handling 50GB+ datasets using Pandas and PySpark.
+- Conducted hyperparameter tuning using Bayesian optimization (Optuna), reducing model training time by 40%.
+
+EDUCATION
+Master of Science in Data Science
+Carnegie Mellon University — Graduated May 2019
+GPA: 3.9 / 4.0
+Thesis: "Attention-Based Neural Networks for Clinical NLP Tasks"
+
+Bachelor of Engineering in Computer Science
+Indian Institute of Technology, Delhi — Graduated May 2017
+GPA: 8.7 / 10.0
+
+CERTIFICATIONS
+- Google Professional Machine Learning Engineer
+- AWS Certified Machine Learning – Specialty
+- Tableau Desktop Specialist
+
+PUBLICATIONS
+- Sharma et al. (2022). "Domain-Adaptive NLP for Finance Sentiment Analysis." EMNLP Workshop.
+- Sharma & Lee (2020). "Efficient CNN Architectures for Industrial Defect Detection." CVPR Workshop.
+
+PROJECTS
+- Built a real-time object detection system using YOLOv8 and deployed it as a FastAPI microservice.
+- Developed an open-source NLP toolkit for Hindi text preprocessing (GitHub: 800+ stars).

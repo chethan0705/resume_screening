@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+*.pkl
+*.joblib
+models/*.pkl
+models/*.joblib
+.DS_Store
+*.log

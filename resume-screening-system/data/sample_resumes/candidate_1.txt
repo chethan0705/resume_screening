@@ -1,0 +1,55 @@
+JAMES ANDERSON
+Senior Software Engineer
+Email: james.anderson@email.com
+Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/jamesanderson
+
+SUMMARY
+Seasoned Senior Software Engineer with 8 years of experience designing and delivering scalable distributed systems. Proven expertise in cloud-native architectures, microservices, and DevOps practices. Strong advocate for clean code, test-driven development, and Agile methodologies. Led cross-functional teams of 6–10 engineers across multiple high-impact projects.
+
+SKILLS
+- Languages: Python, Java, Bash, SQL
+- Cloud & Infrastructure: AWS (EC2, S3, Lambda, RDS, EKS), Docker, Kubernetes, CI/CD, Terraform
+- Databases: PostgreSQL, MySQL, Redis, MongoDB
+- Frameworks & Tools: Spring Boot, FastAPI, Django, REST API, Git, Jenkins, Prometheus, Grafana
+- Methodologies: Agile, Scrum, microservices architecture
+- Soft Skills: leadership, teamwork, problem-solving, communication, mentoring
+
+WORK EXPERIENCE
+
+Senior Software Engineer — TechCorp, San Francisco, CA
+January 2020 – Present (4 years)
+- Architected a microservices platform processing 2M+ daily transactions using Python and Java on AWS EKS.
+- Reduced deployment lead time by 60% by implementing a full CI/CD pipeline with Jenkins, Docker, and Kubernetes.
+- Led a team of 7 engineers; introduced Agile/Scrum ceremonies improving sprint velocity by 35%.
+- Designed and optimized PostgreSQL schemas and Redis caching layers reducing query latency by 45%.
+- Built REST APIs consumed by web and mobile clients serving 500K+ active users.
+- Collaborated with product managers and stakeholders to define technical roadmaps.
+
+Software Engineer — StartupXYZ, Austin, TX
+March 2017 – December 2019 (3 years)
+- Developed core backend services in Python/Django for a SaaS analytics platform.
+- Integrated AWS services (S3, Lambda, SNS) for asynchronous data processing pipelines.
+- Implemented Redis-based session management and caching improving application response time by 30%.
+- Participated in on-call rotation and triaged production incidents with <30 min MTTR.
+- Wrote comprehensive unit and integration tests achieving 85% code coverage.
+
+Junior Developer — WebCo, Remote
+February 2016 – February 2017 (1 year)
+- Built RESTful APIs and database schemas for client-facing web applications.
+- Contributed to migration from monolithic architecture to service-oriented design.
+- Maintained PostgreSQL databases and wrote complex SQL queries for reporting features.
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley — Graduated May 2015
+GPA: 3.6 / 4.0
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect – Associate
+- Certified Kubernetes Administrator (CKA)
+- Oracle Certified Professional Java SE 11 Developer
+
+PROJECTS
+Open-Source: Contributed to several Python libraries on GitHub (500+ stars combined).
+Personal: Built a real-time stock analytics dashboard using FastAPI, Redis, and React.

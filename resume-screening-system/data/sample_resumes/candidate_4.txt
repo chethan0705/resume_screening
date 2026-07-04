@@ -1,0 +1,59 @@
+MARCUS JOHNSON
+Senior DevOps & Cloud Engineer
+Email: marcus.johnson@email.com
+Phone: (555) 456-7890
+LinkedIn: linkedin.com/in/marcusjohnson-devops
+
+SUMMARY
+Senior DevOps and Cloud Engineer with 6 years of experience designing, automating, and managing enterprise cloud infrastructure. Deep expertise in AWS and GCP, infrastructure-as-code, container orchestration, and building resilient CI/CD systems. Passionate about site reliability engineering, security best practices, and enabling developer productivity through automation.
+
+SKILLS
+- Cloud Platforms: AWS (EC2, S3, EKS, RDS, Lambda, VPC, IAM, CloudWatch), GCP (GKE, Compute Engine, Cloud Storage, BigQuery)
+- Containers & Orchestration: Docker, Kubernetes, Helm, Istio
+- Infrastructure as Code: Terraform, Ansible, CloudFormation, Pulumi
+- CI/CD: Jenkins, GitHub Actions, GitLab CI, ArgoCD, CircleCI
+- Scripting: Python, Bash, PowerShell
+- Monitoring & Observability: Prometheus, Grafana, ELK Stack, Datadog, PagerDuty
+- Security: IAM, security best practices, vulnerability scanning, secrets management (Vault), SOC2
+- Networking: VPN, load balancers, DNS, CDN, firewalls, networking fundamentals
+- Operating Systems: Linux (Ubuntu, CentOS, RHEL), Windows Server
+- Other: Git, Kafka, Redis, PostgreSQL, testing, agile
+
+WORK EXPERIENCE
+
+Senior DevOps Engineer — CloudCorp, Seattle, WA
+March 2020 – Present (4 years)
+- Architected and maintained multi-region AWS infrastructure supporting 99.99% SLA for 1M+ users.
+- Led migration of 40+ microservices from on-premise to AWS EKS using Terraform and Helm, reducing infra costs by 35%.
+- Built and maintained GitOps CI/CD pipelines using ArgoCD and GitHub Actions, enabling 20+ deployments per day.
+- Implemented comprehensive observability stack (Prometheus, Grafana, ELK) reducing MTTR by 50%.
+- Enforced security best practices: IAM least-privilege policies, secrets management with HashiCorp Vault, automated vulnerability scanning.
+- Mentored 3 junior DevOps engineers and led weekly infrastructure review meetings.
+- Established disaster recovery procedures with automated failover achieving RPO <1 hour.
+
+Systems Engineer — NetCo, Denver, CO
+January 2018 – February 2020 (2 years)
+- Managed Linux server fleet (150+ nodes) including patching, performance tuning, and capacity planning.
+- Automated infrastructure provisioning using Ansible playbooks, reducing server setup time from 4 hours to 15 minutes.
+- Built initial CI/CD pipeline using Jenkins and Docker for a team of 20 developers.
+- Monitored network infrastructure and resolved connectivity issues across distributed office locations.
+- Implemented backup and recovery procedures for critical databases (PostgreSQL, MySQL).
+- Collaborated with security team to achieve SOC2 Type II compliance.
+
+EDUCATION
+Bachelor of Science in Information Technology
+Colorado State University — Graduated December 2017
+GPA: 3.5 / 4.0
+Concentrations: Network Administration, Systems Programming
+
+CERTIFICATIONS
+- AWS Certified DevOps Engineer – Professional
+- AWS Certified Solutions Architect – Professional
+- Google Cloud Professional Cloud Architect
+- Certified Kubernetes Administrator (CKA)
+- HashiCorp Certified: Terraform Associate
+- Linux Foundation Certified System Administrator (LFCS)
+
+PROJECTS
+- Open-source Terraform modules for AWS multi-account organization setup (GitHub: 1.2K stars).
+- Personal homelab running Kubernetes cluster for testing new tools and automation scripts.

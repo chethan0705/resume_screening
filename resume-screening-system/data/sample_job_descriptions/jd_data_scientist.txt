@@ -1,0 +1,50 @@
+JOB TITLE: Data Scientist
+
+COMPANY: DataDriven Analytics Corp
+LOCATION: New York, NY (Remote-friendly)
+TYPE: Full-Time
+
+ABOUT THE ROLE
+DataDriven Analytics Corp is seeking a skilled Data Scientist to join our AI/ML team. You will develop and deploy machine learning models that power our real-time analytics products, build data pipelines, and generate insights that directly influence business strategy. The ideal candidate has a strong background in applied machine learning, NLP, and statistical analysis, and is comfortable working with large-scale datasets in a fast-paced environment.
+
+RESPONSIBILITIES
+- Develop, evaluate, and deploy machine learning and deep learning models for production use
+- Apply NLP techniques to extract insights from unstructured text data
+- Build and maintain end-to-end data pipelines for feature engineering and model training
+- Collaborate with data engineers to productionize models using MLOps best practices
+- Design experiments and A/B tests; analyze results with rigorous statistical methods
+- Create compelling data visualizations and dashboards for stakeholder communication
+- Write production-quality Python code with proper testing and documentation
+- Translate complex analytical findings into actionable business recommendations
+- Stay current with state-of-the-art ML research and evaluate new techniques
+
+REQUIRED QUALIFICATIONS
+- 3+ years of professional experience in data science or machine learning
+- Strong Python programming skills with data science libraries (Pandas, NumPy, Scikit-learn)
+- Hands-on experience with deep learning frameworks: TensorFlow and/or PyTorch
+- Practical experience with Natural Language Processing (NLP) techniques
+- Proficiency with SQL for data querying and manipulation
+- Experience building data visualizations (Tableau, Power BI, Matplotlib, Seaborn)
+- Solid understanding of statistical methods, probability theory, and experimental design
+- Experience with version control (Git) and collaborative development
+
+PREFERRED QUALIFICATIONS
+- Master's or PhD in Data Science, Statistics, Computer Science, or related field
+- Experience with cloud ML platforms (AWS SageMaker, GCP Vertex AI)
+- Familiarity with MLOps tools (MLflow, Kubeflow, Airflow)
+- Knowledge of distributed computing frameworks (Spark, Hadoop)
+- Contributions to data science open-source projects or publications
+- Experience with transformer-based language models (BERT, GPT, etc.)
+- Familiarity with computer vision techniques
+
+WHAT WE OFFER
+- Competitive salary: $130,000 – $180,000
+- Annual bonus up to 12%
+- Comprehensive benefits package
+- Remote work flexibility
+- Conference attendance budget ($3,000/year)
+- Access to high-performance GPU compute for experimentation
+
+SKILLS REQUIRED: Python, machine learning, deep learning, TensorFlow, PyTorch, NLP, SQL, Scikit-learn, Pandas, NumPy, data visualization, Tableau, communication, problem-solving
+EXPERIENCE REQUIRED: 3 years
+EDUCATION REQUIRED: Master's degree preferred

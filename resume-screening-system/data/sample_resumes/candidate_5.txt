@@ -1,0 +1,57 @@
+SOFIA RODRIGUEZ
+Full-Stack Software Developer
+Email: sofia.rodriguez@email.com
+Phone: (555) 567-8901
+LinkedIn: linkedin.com/in/sofia-rodriguez-dev
+
+SUMMARY
+Creative and pragmatic Full-Stack Developer with 4 years of experience building modern web applications from design to deployment. Specializes in JavaScript/TypeScript ecosystems with expertise in React, Node.js, and GraphQL. Comfortable working across the entire stack — from database design to polished UI. Thrives in collaborative Agile environments and takes pride in delivering high-quality, maintainable code.
+
+SKILLS
+- Languages: JavaScript, TypeScript, HTML5, CSS3, SQL, Python (basic)
+- Frontend: React, Redux, Next.js, Vue.js (basic), Tailwind CSS, Storybook
+- Backend: Node.js, Express.js, GraphQL, REST API
+- Databases: PostgreSQL, MongoDB, Redis (basic), MySQL
+- DevOps & Tools: Docker, Git, GitHub, CI/CD (GitHub Actions), Nginx, Vercel
+- Testing: Jest, React Testing Library, Cypress (E2E), TDD
+- Methodologies: Agile, Scrum, test-driven development
+- Soft Skills: communication, teamwork, problem-solving, user empathy, attention to detail
+
+WORK EXPERIENCE
+
+Full-Stack Developer — WebStartup Inc., Chicago, IL
+August 2020 – Present (3+ years)
+- Architected and built a B2B SaaS platform from scratch using React/TypeScript (frontend) and Node.js/GraphQL (backend), now serving 5,000+ paying customers.
+- Designed PostgreSQL and MongoDB schemas for product catalog and user management systems handling 500K+ records.
+- Implemented real-time features using GraphQL subscriptions and WebSockets, improving user engagement by 40%.
+- Set up CI/CD pipeline using GitHub Actions and Docker, enabling automated testing and zero-downtime deployments.
+- Led migration from REST API to GraphQL, reducing API payload sizes by 35% and improving developer experience.
+- Conducted code reviews and mentored 2 junior developers.
+- Collaborated closely with UX designers to implement pixel-perfect responsive interfaces.
+
+Frontend Developer — DigitalAgency, Chicago, IL
+June 2019 – July 2020 (1+ year)
+- Developed responsive React applications for 10+ client projects in industries ranging from e-commerce to healthcare.
+- Integrated third-party REST APIs (Stripe, Salesforce, Google Maps) into client platforms.
+- Improved application performance: achieved 95+ Lighthouse scores through code splitting, lazy loading, and image optimization.
+- Wrote end-to-end tests with Cypress, catching 30% more bugs before production releases.
+- Collaborated in Agile sprints, participating in planning, retrospectives, and daily standups.
+
+EDUCATION
+Bachelor of Science in Software Engineering
+University of Illinois, Chicago — Graduated May 2019
+GPA: 3.7 / 4.0
+Honors: Dean's List (3 semesters)
+Relevant Courses: Software Architecture, Database Design, Web Systems, Algorithms, UI/UX Design
+
+PROJECTS
+Personal Blog Platform (2023)
+- Built a headless CMS blog using Next.js, TypeScript, and MongoDB with full markdown support and RSS feed.
+
+Real-Time Chat App (2022)
+- Developed a real-time chat application using Node.js, GraphQL subscriptions, and React with end-to-end encryption.
+- Deployed on Docker/Nginx with automated SSL certificate management.
+
+CERTIFICATIONS
+- MongoDB Certified Developer Associate
+- Meta Front-End Developer Certificate (Coursera)

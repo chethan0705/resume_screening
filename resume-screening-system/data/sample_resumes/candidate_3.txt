@@ -1,0 +1,56 @@
+ALEX CHEN
+Junior Software Developer
+Email: alex.chen@email.com
+Phone: (555) 345-6789
+LinkedIn: linkedin.com/in/alexchen-dev
+GitHub: github.com/alexchen-dev
+
+SUMMARY
+Motivated and detail-oriented Junior Software Developer with 1 year of professional experience and a strong foundation in computer science fundamentals. Recent graduate eager to grow within a collaborative engineering team. Passionate about writing clean, maintainable code and continuously learning new technologies.
+
+SKILLS
+- Programming Languages: Python, JavaScript, HTML, CSS, SQL
+- Frameworks & Libraries: React, Node.js (basic), Flask (basic)
+- Tools & Platforms: Git, GitHub, VS Code, Postman, Linux (basic)
+- Databases: MySQL, SQLite, basic PostgreSQL
+- Soft Skills: teamwork, communication, problem-solving, quick learner, adaptable
+
+WORK EXPERIENCE
+
+Junior Developer — SmallCo Software, Portland, OR
+June 2023 – Present (6 months)
+- Developed and maintained front-end components using React for a small business management platform.
+- Wrote SQL queries to generate weekly reports from MySQL databases.
+- Collaborated with senior developers to debug and resolve production issues.
+- Participated in daily Agile standups and bi-weekly sprint retrospectives.
+- Wrote unit tests for React components using Jest achieving 70% code coverage.
+
+Software Development Intern — LocalAgency, Portland, OR
+January 2023 – May 2023 (5 months)
+- Built a client-facing portfolio website using React and integrated a REST API from a third-party CMS.
+- Automated repetitive data entry tasks using Python scripts, saving 4 hours per week.
+- Assisted in migrating legacy SQL queries to a new PostgreSQL schema.
+- Wrote technical documentation for internal development workflows.
+
+EDUCATION
+Bachelor of Science in Computer Science
+Oregon State University — Graduated December 2022
+GPA: 3.4 / 4.0
+Relevant Courses: Data Structures & Algorithms, Database Systems, Web Development, Operating Systems, Software Engineering
+
+ACADEMIC PROJECTS
+E-commerce Platform (Capstone Project, 2022)
+- Built a full-stack e-commerce application using Python/Flask (backend) and React (frontend).
+- Implemented user authentication, product catalog, and shopping cart features.
+- Deployed to Heroku using Git-based CI pipeline.
+
+Data Analysis Dashboard (2022)
+- Created a data visualization dashboard using Python and Matplotlib to analyze public datasets.
+- Connected to a SQLite database for persistent storage.
+
+CERTIFICATIONS
+- freeCodeCamp Responsive Web Design Certification
+- Python for Everybody (Coursera, University of Michigan)
+
+INTERESTS
+Open-source contribution, competitive programming (LeetCode), hiking.
